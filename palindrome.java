@@ -1,19 +1,7 @@
 //Assignment:
 //Write a Java program that checks whether a number entered by the user is a palindrome.
 
-//Requirements:
-
-//Prompt the user to enter an integer.
-
-//Reverse the digits of the integer.
-
 //Print whether the original number is a palindrome (the same backward as forward).
-
-//Bonus:
-//Handle negative numbers gracefully (e.g., treat -121 as not a palindrome).
-
-//Let me know if you’d like hints, flashcards, or a solution template!
-
 
 import java.util.Scanner;
 
@@ -41,4 +29,5 @@ public class palindrome{
         }
         s.close();
     }
+
 }
